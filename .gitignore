@@ -6,3 +6,7 @@ dist/
 *.txt
 *.log
 preview.png
+installer/vendor/
+installer/checks.iss
+installer/out/
+!installer/licenses/*.txt

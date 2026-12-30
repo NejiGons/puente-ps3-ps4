@@ -1,0 +1,27 @@
+[
+  {
+    "name": "bth.msi",
+    "url": "https://github.com/nefarius/BthPS3/releases/download/setup-v3.3.1/Nefarius_BthPS3_Drivers_x64_arm64_v3.3.1.msi",
+    "sha256": "5915BF3D9A24263577F1152D8A370B423755A7BEC5205A067133691AF980E3A5"
+  },
+  {
+    "name": "desktop10.exe",
+    "url": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/10.0.16/windowsdesktop-runtime-10.0.16-win-x64.exe",
+    "sha256": "CB64D47D25E65B95D9A33ACACABC8742BF432DB2CC687E0642765566FC3A3FD3"
+  },
+  {
+    "name": "desktop8.exe",
+    "url": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/8.0.34/windowsdesktop-runtime-8.0.34-win-x64.exe",
+    "sha256": "37AA8A02ACC1973DDD7E3DE993A02007CCEF26B48FA35B09D087FA8AB4602795"
+  },
+  {
+    "name": "dshid.msi",
+    "url": "https://github.com/nefarius/DsHidMini/releases/download/setup-v3.28.0/Nefarius_DsHidMini_Drivers_x64_arm64_v3.28.0.msi",
+    "sha256": "3EC1DD2044AC87A1DDE0F333569F292827F49C1382B6F620723B3C46153782AD"
+  },
+  {
+    "name": "vigem.exe",
+    "url": "https://github.com/nefarius/ViGEmBus/releases/download/v1.22.0/ViGEmBus_1.22.0_x64_x86_arm64.exe",
+    "sha256": "89220A7865076B342892F98865F3499FB7C4CFD673159E89D352C360FD014C6A"
+  }
+]
